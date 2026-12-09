@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Kegiatan Menyimak Anekdot</title>
+<meta name="claude:search" content="Media pembelajaran Bahasa Indonesia kelas X SMK. Siswa mendengarkan audio anekdot lalu mengerjakan lima soal pilihan ganda dan dua soal uraian, dengan skor otomatis dan rekap jawaban. Mirip platform kuis dan latihan menyimak digital.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f3f6fb;--card:#fff;--tx:#1b2438;--mut:#5b667d;--pri:#2563eb;--pri2:#7c3aed;--ok:#15803d;--okb:#dcfce7;--no:#b91c1c;--nob:#fee2e2;--bd:#dbe3f0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1524;--card:#18203a;--tx:#e8edf8;--mut:#9aa6c0;--pri:#60a5fa;--pri2:#a78bfa;--ok:#4ade80;--okb:#12351f;--no:#f87171;--nob:#3b1519;--bd:#2a3556}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1524;--card:#18203a;--tx:#e8edf8;--mut:#9aa6c0;--pri:#60a5fa;--pri2:#a78bfa;--ok:#4ade80;--okb:#12351f;--no:#f87171;--nob:#3b1519;--bd:#2a3556}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;padding:28px 18px 34px;text-align:center}
+header h1{margin:6px 0 4px;font-size:clamp(1.5rem,5vw,2.2rem)}
+header p{margin:0;opacity:.92}
+.badge{display:inline-block;background:rgba(255,255,255,.2);padding:3px 12px;border-radius:99px;font-size:.85rem}
+main{max-width:760px;margin:-18px auto 40px;padding:0 14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+h2{margin:0 0 10px;font-size:1.25rem}
+.steps{display:grid;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.steps li{display:flex;gap:10px;align-items:center;color:var(--mut)}
+.steps b{background:var(--pri);color:#fff;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:.85rem;flex:none}
+.note{background:var(--bg);border-left:4px solid var(--pri);padding:10px 12px;border-radius:8px;color:var(--mut);margin:12px 0}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:11px 18px;font-weight:600;background:var(--pri);color:#fff}
+button.sec{background:var(--bg);color:var(--tx);border:1px solid var(--bd)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.stage{display:flex;justify-content:center;gap:14px;font-size:2.4rem;padding:14px 0}
+.stage span{opacity:.35;transition:.2s}.stage span.on{opacity:1;transform:scale(1.25)}
+.bar{height:10px;background:var(--bd);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pri),var(--pri2));transition:width .25s}
+.time{display:flex;justify-content:space-between;color:var(--mut);font-size:.85rem;margin-top:4px}
+.status{color:var(--mut);text-align:center;min-height:1.5em}
+.q{border-top:1px solid var(--bd);padding:14px 0}
+.q:first-of-type{border-top:0}
+.q p{margin:0 0 8px;font-weight:600}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid var(--bd);border-radius:10px;margin:6px 0;cursor:pointer}
+.opt input{margin-top:5px}
+.opt:has(input:checked){border-color:var(--pri);background:var(--bg)}
+.opt.ok{background:var(--okb);border-color:var(--ok)}.opt.no{background:var(--nob);border-color:var(--no)}
+textarea,input[type=text]{width:100%;font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:10px}
+textarea{min-height:150px;resize:vertical}
+label.f{display:block;font-weight:600;margin:8px 0 4px}
+.row{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+.exp{margin-top:6px;font-size:.92rem;color:var(--mut)}
+.score{text-align:center}.score .n{font-size:3rem;font-weight:800;color:var(--pri)}
+.stats{display:flex;justify-content:center;gap:20px;color:var(--mut)}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:10px;font-size:.82rem;max-height:220px;overflow:auto}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header>
+  <span class="badge">🎧 Bahasa Indonesia · Kelas X SMK</span>
+  <h1>Kegiatan Menyimak Anekdot</h1>
+  <p>Materi: Teks Anekdot</p>
+</header>
+<main>
+<section class="card">
+  <h2>📋 Petunjuk Kegiatan</h2>
+  <ul class="steps">
+    <li><b>1</b>Dengarkan audio anekdot sampai selesai (boleh diulang).</li>
+    <li><b>2</b>Tekan "Mulai Latihan Soal".</li>
+    <li><b>3</b>Kerjakan 5 soal pilihan ganda dan 2 soal uraian.</li>
+    <li><b>4</b>Tekan "Kirim Jawaban" dan lihat hasilmu.</li>
+  </ul>
+  <div class="note">Gunakan earphone atau speaker. Jawabanmu tersimpan otomatis di perangkat ini jika halaman tidak sengaja dimuat ulang.</div>
+</section>
+
+<section class="card" id="audioCard">
+  <h2>🎙️ Kegiatan 1 – Menyimak Anekdot</h2>
+  <p>Dengarkan cerita anekdot berikut dengan saksama. Perhatikan setiap peristiwa, dialog, sindiran, dan pesan yang disampaikan. Setelah selesai menyimak, kerjakan latihan soal yang tersedia.</p>
+  <div class="stage" aria-hidden="true"><span id="v0">🎙️</span><span id="v1">👩‍🏫</span><span id="v2">🧑‍🎓</span></div>
+  <div class="bar"><i id="pg"></i></div>
+  <div class="time"><span id="tc">0:00</span><span id="tt">± 0:00</span></div>
+  <p class="status" id="st">Tekan "Mulai Menyimak" untuk memulai.</p>
+  <div class="ctrl">
+    <button id="bStart">▶ Mulai Menyimak</button>
+    <button id="bPause" class="sec" disabled>⏸ Pause</button>
+    <button id="bResume" class="sec" disabled>⏯ Lanjutkan</button>
+    <button id="bRepeat" class="sec" disabled>🔁 Ulangi</button>
+  </div>
+  <div class="note" id="vnote">Audio dibacakan oleh suara bawaan perangkat (gratis, tanpa API berbayar). Kualitasnya bergantung pada HP/laptop dan bisa terdengar kurang natural. Di Chrome, suara terbaik biasanya tersedia di Android atau Chrome dengan suara Google Bahasa Indonesia.</div>
+  <button id="bQuiz" disabled>MULAI LATIHAN SOAL</button>
+  <span class="status" id="qhint"> Aktif setelah audio selesai.</span>
+</section>
+
+<section class="card hide" id="quiz">
+  <h2>✍️ Latihan Kegiatan 1</h2>
+  <p>Setelah menyimak anekdot <i>Sinyal Paling Kuat</i>, jawablah pertanyaan berikut dengan tepat.</p>
+  <div class="row">
+    <div><label class="f" for="nama">Nama</label><input type="text" id="nama" autocomplete="name"></div>
+    <div><label class="f" for="kelas">Kelas</label><input type="text" id="kelas" placeholder="contoh: X TKJ 1"></div>
+  </div>
+  <h2 style="margin-top:18px">A. Pilihan Ganda</h2>
+  <div id="mc"></div>
+  <h2 style="margin-top:18px">B. Soal Uraian</h2>
+  <div class="q"><p>1. Nilailah kritik Bu Ratna menggunakan tiga kriteria rubrik (kejelasan kritik, kesantunan, dan manfaat pesan). Sertakan alasan untuk setiap kriteria.</p><textarea id="u1" placeholder="Ketik jawabanmu di sini..."></textarea></div>
+  <div class="q"><p>2. Tuliskan ulang teguran Bu Ratna dalam bentuk kritik yang kasar. Jelaskan perbedaan dampak kedua cara tersebut terhadap Bima dan suasana kelas.</p><textarea id="u2" placeholder="Ketik jawabanmu di sini..."></textarea></div>
+  <p class="status" id="saved"></p>
+  <button id="bSend">Kirim Jawaban</button>
+</section>
+
+<section class="card hide" id="result">
+  <h2>📊 Hasil Penilaian</h2>
+  <div class="score"><div class="n" id="sc">0</div><div class="stats"><span id="sb">Benar: 0</span><span id="ss">Salah: 0</span></div></div>
+  <div id="review"></div>
+  <div class="note">Jawaban uraian diperiksa guru secara manual (ketepatan isi, alasan, dan kelengkapan). Tidak ada nilai otomatis untuk uraian.</div>
+  <h2>📨 Rekap untuk Guru</h2>
+  <p class="status" style="text-align:left">Salin rekap berikut lalu kirim ke gurumu (WhatsApp, e-mail, atau tempel di tugas kelas).</p>
+  <pre id="rekap"></pre>
+  <div class="ctrl"><button id="bCopy">📋 Salin Rekap (CSV)</button><button class="sec" id="bReset">Kerjakan Ulang</button></div>
+  <p class="status" id="cp"></p>
+</section>
+</main>
+
+<script>
+(function(){
+var SEG=[
+["N","Laboratorium Teknik Komputer dan Jaringan siang itu terasa sejuk. Bu Ratna berdiri di depan kelas."],
+["R","Baik, anak-anak, hari ini kita praktik konfigurasi router. Ikuti langkah di modul, ya."],
+["N","Semua siswa mulai bekerja, kecuali Bima. Matanya terpaku pada layar ponsel di bawah meja. Sesekali ia tersenyum sendiri, sementara router di depannya masih menyala dengan pengaturan awal."],
+["N","Bu Ratna berjalan pelan mendekat."],
+["R","Bima, ponselmu itu sinyalnya kuat sekali, ya?"],
+["N","Bima mendongak, bingung."],
+["B","Kok Ibu tahu?"],
+["R","Soalnya dari tadi matamu tidak bisa lepas darinya,"],
+["N","jawab Bu Ratna sambil tersenyum."],
+["R","Coba sinyal router di depanmu sekuat itu menarik perhatianmu. Konfigurasinya pasti sudah selesai dari tadi."],
+["N","Teman-teman sekelas tertawa. Bima tersipu, lalu segera memasukkan ponselnya ke dalam tas. Siang itu, router Bima menjadi yang pertama berhasil terhubung ke jaringan."]];
+var PR={N:{p:1,r:.92,i:0},R:{p:1.25,r:.98,i:1},B:{p:.7,r:1.02,i:2}};
+var GAP=380,CPS=13;
+var $=function(i){return document.getElementById(i)};
+var syn=window.speechSynthesis,voices=[],idx=0,playing=false,paused=false,done=false,tmr=null,segStart=0,timeout=null,token=0;
+var dur=SEG.map(function(s){return s[1].length/CPS/PR[s[0]].r+GAP/1000});
+var total=dur.reduce(function(a,b){return a+b},0);
+function fmt(s){s=Math.max(0,Math.round(s));return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+$("tt").textContent="± "+fmt(total);
+function loadV(){voices=(syn?syn.getVoices():[]).filter(function(v){return /^id/i.test(v.lang)||/indonesia/i.test(v.name)})}
+if(syn){loadV();syn.onvoiceschanged=loadV}
+function pick(k){
+  if(!voices.length)return null;
+  var f=voices.filter(function(v){return /female|perempuan|damayanti|gadis|google/i.test(v.name)}),
+      m=voices.filter(function(v){return /male|laki|andika|arif/i.test(v.name)&&!/female/i.test(v.name)});
+  if(k==="B"&&m.length)return m[0];
+  if(k==="R"&&f.length)return f[0];
+  if(k==="N"&&voices.length>1)return voices[Math.min(1,voices.length-1)]===(f[0]||{})&&voices[0]?voices[0]:(voices[1]||voices[0]);
+  return voices[0];
+}
+function stage(i){["v0","v1","v2"].forEach(function(id,n){$(id).classList.toggle("on",n===i)})}
+function setProg(){
+  var cum=0;for(var i=0;i<idx;i++)cum+=dur[i];
+  var el=playing&&!paused?(Date.now()-segStart)/1000:0;
+  var cur=cum+Math.min(el,dur[idx]||0);
+  if(done)cur=total;
+  $("pg").style.width=Math.min(100,cur/total*100)+"%";
+  $("tc").textContent=fmt(cur);
+}
+function btn(){
+  $("bStart").disabled=playing||paused;
+  $("bPause").disabled=!(playing&&!paused);
+  $("bResume").disabled=!paused;
+  $("bRepeat").disabled=!(playing||paused||done);
+}
+function speak(){
+  if(!playing||paused)return;
+  if(idx>=SEG.length){finish();return}
+  var s=SEG[idx],pf=PR[s[0]],u=new SpeechSynthesisUtterance(s[1]),my=++token;
+  u.lang="id-ID";u.pitch=pf.p;u.rate=pf.r;
+  var v=pick(s[0]);if(v)u.voice=v;
+  stage(pf.i);segStart=Date.now();
+  u.onend=function(){
+    if(my!==token)return;
+    idx++;timeout=setTimeout(speak,GAP);
+  };
+  u.onerror=function(e){
+    if(my!==token||e.error==="canceled"||e.error==="interrupted")return;
+    $("st").textContent="Audio tidak dapat diputar di perangkat ini. Coba buka di Google Chrome.";
+    playing=false;btn();
+  };
+  syn.speak(u);
+}
+function start(from){
+  if(!syn||!window.SpeechSynthesisUtterance){$("st").textContent="Perangkat ini tidak mendukung suara bawaan. Gunakan Google Chrome terbaru.";return}
+  loadV();syn.cancel();clearTimeout(timeout);token++;
+  idx=from||0;playing=true;paused=false;done=false;
+  $("st").textContent="Sedang menyimak... 🎧";btn();
+  setTimeout(speak,150);
+}
+function finish(){
+  playing=false;paused=false;done=true;stage(-1);
+  $("st").textContent="Audio selesai. Kamu boleh memutar ulang atau lanjut ke latihan soal.";
+  $("bQuiz").disabled=false;$("qhint").textContent="";btn();setProg();
+}
+$("bStart").onclick=function(){start(0)};
+$("bRepeat").onclick=function(){start(0)};
+$("bPause").onclick=function(){paused=true;token++;clearTimeout(timeout);syn.cancel();$("st").textContent="Dijeda.";btn()};
+$("bResume").onclick=function(){paused=false;$("st").textContent="Sedang menyimak... 🎧";btn();setTimeout(speak,100)};
+tmr=setInterval(setProg,250);
+window.addEventListener("beforeunload",function(){if(syn)syn.cancel()});
+
+/* ---- Soal ---- */
+var MC=[
+{q:"Perilaku yang dikritik dalam anekdot tersebut adalah ....",o:["Guru yang terlalu tegas saat praktik.","Siswa yang bermain ponsel saat praktik.","Sinyal internet sekolah yang lemah.","Router laboratorium yang rusak.","Siswa yang terlambat masuk laboratorium."],k:1,e:"Bima asyik dengan ponselnya saat praktik, dan itulah yang disindir Bu Ratna."},
+{q:"Kalimat yang mengandung sindiran adalah ....",o:["\u201CBaik, anak-anak, hari ini kita praktik konfigurasi router.\u201D","\u201CKok Ibu tahu?\u201D","\u201CBima, ponselmu itu sinyalnya kuat sekali, ya?\u201D","Teman-teman sekelas tertawa.","Bima segera memasukkan ponselnya ke dalam tas."],k:2,e:"Pujian soal sinyal ponsel sebenarnya sindiran halus agar Bima berhenti bermain ponsel."},
+{q:"Kritik Bu Ratna terasa santun karena ....",o:["Ia tidak menyebutkan nama siswa yang dikritik.","Ia menyampaikan kritik dengan humor tanpa membentak.","Ia menyita ponsel Bima.","Ia meminta siswa lain menegur Bima.","Ia menunda kritik sampai praktik selesai."],k:1,e:"Bu Ratna memakai humor dan nada ramah, tanpa membentak atau mempermalukan."},
+{q:"Pesan tersirat anekdot tersebut adalah ....",o:["Ponsel sebaiknya tidak dibawa ke sekolah.","Router harus memiliki sinyal yang kuat.","Siswa perlu memusatkan perhatian pada tugas saat praktik.","Guru harus selalu bercanda di kelas.","Praktik konfigurasi router itu sulit."],k:2,e:"Inti cerita: fokus pada tugas saat praktik, bukan pada hal lain."},
+{q:"Reaksi Bima setelah mendengar ucapan Bu Ratna adalah ....",o:["Marah dan keluar dari laboratorium.","Membantah ucapan gurunya.","Tersipu, lalu memasukkan ponsel ke dalam tas.","Tertawa paling keras di antara teman-temannya.","Meminta izin untuk menelepon."],k:2,e:"Bima merasa malu, lalu menyimpan ponselnya dan kembali fokus."}];
+var L="ABCDE",mc=$("mc"),KEY="anekdot_sinyal_v1";
+MC.forEach(function(m,i){
+  var d=document.createElement("div");d.className="q";
+  var h="<p>"+(i+1)+". "+m.q+"</p>";
+  m.o.forEach(function(t,j){h+='<label class="opt" id="o'+i+j+'"><input type="radio" name="q'+i+'" value="'+j+'"><span><b>'+L[j]+".</b> "+t+"</span></label>"});
+  d.innerHTML=h;mc.appendChild(d);
+});
+$("bQuiz").onclick=function(){$("quiz").classList.remove("hide");$("quiz").scrollIntoView()};
+
+/* ---- Simpan sementara ---- */
+function collect(){
+  var a=[];for(var i=0;i<5;i++){var c=document.querySelector('input[name=q'+i+']:checked');a.push(c?+c.value:-1)}
+  return{nama:$("nama").value,kelas:$("kelas").value,mc:a,u1:$("u1").value,u2:$("u2").value};
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(collect()));$("saved").textContent="✔ Tersimpan otomatis"}catch(e){}}
+function load(){
+  try{var d=JSON.parse(localStorage.getItem(KEY)||"null");if(!d)return;
+    $("nama").value=d.nama||"";$("kelas").value=d.kelas||"";$("u1").value=d.u1||"";$("u2").value=d.u2||"";
+    d.mc.forEach(function(v,i){if(v>=0){var r=document.querySelector('input[name=q'+i+'][value="'+v+'"]');if(r)r.checked=true}});
+    if(d.nama||d.u1||d.u2||d.mc.some(function(x){return x>=0})){$("quiz").classList.remove("hide");$("bQuiz").disabled=false;$("qhint").textContent="";$("saved").textContent="Jawaban sebelumnya dipulihkan."}
+  }catch(e){}
+}
+$("quiz").addEventListener("input",save);$("quiz").addEventListener("change",save);load();
+
+/* ---- Kirim ---- */
+function q(s){return '"'+String(s).replace(/"/g,'""')+'"'}
+$("bSend").onclick=function(){
+  var d=collect();
+  if(!d.nama.trim()||!d.kelas.trim()){$("saved").textContent="⚠ Isi nama dan kelas dulu ya.";$("nama").focus();$("nama").scrollIntoView();return}
+  var b=0,h="";
+  MC.forEach(function(m,i){
+    var ok=d.mc[i]===m.k;if(ok)b++;
+    for(var j=0;j<5;j++){var el=$("o"+i+j);el.classList.remove("ok","no");el.querySelector("input").disabled=true;
+      if(j===m.k)el.classList.add("ok");else if(j===d.mc[i])el.classList.add("no")}
+    h+='<div class="q"><p>'+(ok?"✅":"❌")+" Soal "+(i+1)+" — Kunci: "+L[m.k]+'</p><div class="exp">'+m.e+"</div></div>";
+  });
+  $("sc").textContent=b*20;$("sb").textContent="Benar: "+b;$("ss").textContent="Salah: "+(5-b);$("review").innerHTML=h;
+  var csv="Nama,Kelas,Skor PG,Benar,Salah,Jawaban PG,Uraian 1,Uraian 2\n"+[q(d.nama),q(d.kelas),b*20,b,5-b,q(d.mc.map(function(x){return x<0?"-":L[x]}).join(" ")),q(d.u1),q(d.u2)].join(",");
+  $("rekap").textContent=csv;$("result").classList.remove("hide");$("result").scrollIntoView();
+  $("bSend").disabled=true;
+};
+$("bCopy").onclick=function(){
+  var t=$("rekap").textContent;
+  function ok(){$("cp").textContent="✔ Rekap tersalin. Tempel dan kirim ke gurumu."}
+  function fb(){var r=document.createRange();r.selectNodeContents($("rekap"));var s=getSelection();s.removeAllRanges();s.addRange(r);$("cp").textContent="Teks rekap terpilih. Salin secara manual (tahan lalu pilih Salin)."}
+  try{navigator.clipboard.writeText(t).then(ok,fb)}catch(e){fb()}
+};
+$("bReset").onclick=function(){
+  try{localStorage.removeItem(KEY)}catch(e){}
+  location.reload();
+};
+})();
+</script>
+</body>
+</html>
